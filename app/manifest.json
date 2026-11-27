@@ -1,0 +1,10 @@
+{
+  "name": "Chat with English",
+  "short_name": "Chat English",
+  "description": "Your personal AI English tutor",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#102a50",
+  "icons": []
+}
